@@ -1,0 +1,14 @@
+Lexi · Starter vocabulary for A2 learners, edition 1
+Words.tsv is licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The frequency column adapts the New General Service List 1.2 (2023)
+by Charles Browne, Brent Culligan and Joseph Phillips, CC BY-SA 4.0.
+Source: https://www.newgeneralservicelist.com/new-general-service-list
+File: https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv
+
+Changes: selection, case matching, addition of everyday vocabulary,
+Ukrainian glosses, topic and approximate CEFR labels, chunks and original
+examples written for Lexi using reusable sentence patterns.
+Ranks above 5000 indicate supplemental sort positions, not NGSL frequencies.
+The vocabulary license applies to Words.tsv. No endorsement is implied.
